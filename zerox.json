@@ -93,22 +93,19 @@
       "createdAt": "2026-11-27T14:31:34.054Z"
     },
     "TEST": {
-      "tier": "1-Day Pass",
-      "durationHours": 24,
-      "isActivated": true,
-      "activatedAt": "2026-11-27T17:03:59.933Z",
-      "expires": "2026-11-28T17:03:59.933Z",
+      "tier": "3-Day Pass",
+      "durationHours": 72,
+      "isActivated": false,
+      "activatedAt": null,
+      "expires": "Not Activated",
       "status": "active",
-      "hwid": "c86a2c16fcadceac, f73c794ac9ba7129",
-      "activeDevices": [
-        "c86a2c16fcadceac",
-        "f73c794ac9ba7129"
-      ],
+      "hwid": null,
+      "activeDevices": [],
       "deviceLimit": "unlimited",
       "notes": "",
-      "seller": "ZEROX PANEL OFFICIAL",
+      "seller": "DARK AURA",
       "createdBy": "Owner",
-      "createdAt": "2026-11-27T16:44:40.755Z"
+      "createdAt": "2026-11-29T05:09:01.850Z"
     }
   }
 }
