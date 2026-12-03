@@ -22,7 +22,14 @@
     "chams3dRules": "[\n  {\n    \"search\": \"c8a0a7e7d90b9dc4abeb5dbdce044e86\",\n    \"replace\": \"216a7113b7f1bc74eb2289d47f2a406d\"\n  },\n  {\n    \"search\": \"216a7113b7f1bc74eb2289d47f2a406d\",\n    \"replace\": \"c8a0a7e7d90b9dc4abeb5dbdce044e86\"\n  }\n]",
     "bodyOffsets": "[\n  {\n    \"offset\": 29004,\n    \"hex\": \"0x0714C\",\n    \"name\": \"Male_Body_Hitbox_Original\",\n    \"orry\": \"4C7B5ABD0A5766BB1E2148BA2AC2CF3B96FB283DE8B117BDE3997F3F0400803F0100803FFCFF7F3F10000000626F6E655F4C6566745F576561706F6E23AAA6B8460ACD70\",\n    \"chest\": \"00000080000000000000000000000000BFB22F3F4332733666037B35721CC73F721CC73F721CC73F10000000626F6E655F486561640000000000000023AAA6B8B2F71FA4\"\n  },\n  {\n    \"offset\": 42432,\n    \"hex\": \"0x0A5C0\",\n    \"name\": \"Female_Body_Hitbox_Original\",\n    \"orry\": \"477B5ABDAE5766BB5C1F48BA1BC0CF3B9CFB283DA2B117BDE4997F3F0400803F0000803FFEFF7F3F10000000626F6E655F4C6566745F576561706F6E23AAA6B8460ACD70\",\n    \"chest\": \"00000080000000000000000000000000BFB22F3F4332733666037B350100C03F0100C03F0100C03F10000000626F6E655F486561640000000000000023AAA6B8B2F71FA4\"\n  }\n]"
   },
-  "resellers": {},
+  "resellers": {
+    "INR-GAMER-122333": {
+      "credits": 50,
+      "expires": "2027-02-01",
+      "status": "active",
+      "createdAt": "2026-12-03T17:21:28.667Z"
+    }
+  },
   "keys": {
     "XXX": {
       "tier": "1-Day Pass",
