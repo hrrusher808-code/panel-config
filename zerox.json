@@ -139,12 +139,14 @@
     "ROCK": {
       "tier": "1-Day Pass",
       "durationHours": 24,
-      "isActivated": false,
-      "activatedAt": null,
-      "expires": "Not Activated",
+      "isActivated": true,
+      "activatedAt": "2026-12-04T02:15:41.947Z",
+      "expires": "2026-12-05T02:15:41.947Z",
       "status": "active",
-      "hwid": null,
-      "activeDevices": [],
+      "hwid": "dd963e4daa93952c",
+      "activeDevices": [
+        "dd963e4daa93952c"
+      ],
       "deviceLimit": 1,
       "notes": "",
       "seller": "INR-GAMER-122333",
