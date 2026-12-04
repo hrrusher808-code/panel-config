@@ -152,6 +152,21 @@
       "seller": "INR-GAMER-122333",
       "createdBy": "INR-GAMER-122333",
       "createdAt": "2026-12-04T02:01:40.426Z"
+    },
+    "ZEROX-75UI-MCOC": {
+      "tier": "1-Day Pass",
+      "durationHours": 24,
+      "isActivated": false,
+      "activatedAt": null,
+      "expires": "Not Activated",
+      "status": "active",
+      "hwid": null,
+      "activeDevices": [],
+      "deviceLimit": 1,
+      "notes": "",
+      "seller": "ZEROX PANEL OFFICIAL",
+      "createdBy": "Owner",
+      "createdAt": "2026-12-04T08:11:39.562Z"
     }
   }
 }
