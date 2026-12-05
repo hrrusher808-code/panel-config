@@ -192,9 +192,10 @@
       "activatedAt": "2026-12-05T16:31:26.863Z",
       "expires": "2026-12-06T16:31:26.863Z",
       "status": "active",
-      "hwid": "4f8c34d3ef55592c",
+      "hwid": "4f8c34d3ef55592c, c1a6b78796c3700e",
       "activeDevices": [
-        "4f8c34d3ef55592c"
+        "4f8c34d3ef55592c",
+        "c1a6b78796c3700e"
       ],
       "deviceLimit": "unlimited",
       "notes": "",
