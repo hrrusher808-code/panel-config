@@ -184,6 +184,21 @@
       "seller": "INR-GAMER-122333",
       "createdBy": "INR-GAMER-122333",
       "createdAt": "2026-12-05T06:23:26.754Z"
+    },
+    "ZEROX-TRIAL": {
+      "tier": "1-Day Pass",
+      "durationHours": 24,
+      "isActivated": false,
+      "activatedAt": null,
+      "expires": "Not Activated",
+      "status": "active",
+      "hwid": null,
+      "activeDevices": [],
+      "deviceLimit": "unlimited",
+      "notes": "",
+      "seller": "ZEROX PANEL OFFICIAL",
+      "createdBy": "Owner",
+      "createdAt": "2026-12-05T16:26:21.807Z"
     }
   }
 }
