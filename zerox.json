@@ -119,23 +119,6 @@
       "createdBy": "Owner",
       "createdAt": "2026-11-29T05:09:01.850Z"
     },
-    "testagain": {
-      "tier": "1-Day Pass",
-      "durationHours": 24,
-      "isActivated": true,
-      "activatedAt": "2026-12-02T15:03:33.391Z",
-      "expires": "2026-12-03T15:03:33.391Z",
-      "status": "active",
-      "hwid": "8043f0f6db2222c8",
-      "activeDevices": [
-        "8043f0f6db2222c8"
-      ],
-      "deviceLimit": 1,
-      "notes": "",
-      "seller": "ZEROX PANEL OFFICIAL",
-      "createdBy": "Owner",
-      "createdAt": "2026-12-02T15:03:10.691Z"
-    },
     "ZEROX-TRIAL": {
       "tier": "1-Day Pass",
       "durationHours": 24,
