@@ -65,23 +65,6 @@
       "createdBy": "Owner",
       "createdAt": "2026-11-27T14:17:11.989Z"
     },
-    "ZEROX-NAFZ-XO0U": {
-      "tier": "1-Day Pass",
-      "durationHours": 24,
-      "isActivated": true,
-      "activatedAt": "2026-11-27T14:40:42.063Z",
-      "expires": "2026-11-28T14:40:42.063Z",
-      "status": "active",
-      "hwid": "9ebcc5a8b3b3230b",
-      "activeDevices": [
-        "9ebcc5a8b3b3230b"
-      ],
-      "deviceLimit": 1,
-      "notes": "",
-      "seller": "ZEROX PANEL OFFICIAL",
-      "createdBy": "Owner",
-      "createdAt": "2026-11-27T14:31:34.054Z"
-    },
     "ZEROX-TRIAL": {
       "tier": "1-Day Pass",
       "durationHours": 24,
