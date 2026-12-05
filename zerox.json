@@ -188,12 +188,14 @@
     "ZEROX-TRIAL": {
       "tier": "1-Day Pass",
       "durationHours": 24,
-      "isActivated": false,
-      "activatedAt": null,
-      "expires": "Not Activated",
+      "isActivated": true,
+      "activatedAt": "2026-12-05T16:31:26.863Z",
+      "expires": "2026-12-06T16:31:26.863Z",
       "status": "active",
-      "hwid": null,
-      "activeDevices": [],
+      "hwid": "4f8c34d3ef55592c",
+      "activeDevices": [
+        "4f8c34d3ef55592c"
+      ],
       "deviceLimit": "unlimited",
       "notes": "",
       "seller": "ZEROX PANEL OFFICIAL",
