@@ -136,23 +136,6 @@
       "createdBy": "Owner",
       "createdAt": "2026-12-02T15:03:10.691Z"
     },
-    "ROCK": {
-      "tier": "1-Day Pass",
-      "durationHours": 24,
-      "isActivated": true,
-      "activatedAt": "2026-12-04T02:15:41.947Z",
-      "expires": "2026-12-05T02:15:41.947Z",
-      "status": "active",
-      "hwid": "dd963e4daa93952c",
-      "activeDevices": [
-        "dd963e4daa93952c"
-      ],
-      "deviceLimit": 1,
-      "notes": "",
-      "seller": "INR-GAMER-122333",
-      "createdBy": "INR-GAMER-122333",
-      "createdAt": "2026-12-04T02:01:40.426Z"
-    },
     "ZEROX-TRIAL": {
       "tier": "1-Day Pass",
       "durationHours": 24,
