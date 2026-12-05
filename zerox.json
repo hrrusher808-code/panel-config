@@ -153,23 +153,6 @@
       "createdBy": "INR-GAMER-122333",
       "createdAt": "2026-12-04T02:01:40.426Z"
     },
-    "ZEROX-75UI-MCOC": {
-      "tier": "1-Day Pass",
-      "durationHours": 24,
-      "isActivated": true,
-      "activatedAt": "2026-12-04T08:12:12.550Z",
-      "expires": "2026-12-05T08:12:12.550Z",
-      "status": "active",
-      "hwid": "e2c8909eb4e96d47",
-      "activeDevices": [
-        "e2c8909eb4e96d47"
-      ],
-      "deviceLimit": 1,
-      "notes": "",
-      "seller": "ZEROX PANEL OFFICIAL",
-      "createdBy": "Owner",
-      "createdAt": "2026-12-04T08:11:39.562Z"
-    },
     "ZEROX-TRIAL": {
       "tier": "1-Day Pass",
       "durationHours": 24,
