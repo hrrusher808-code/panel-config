@@ -31,23 +31,6 @@
     }
   },
   "keys": {
-    "ZEROX-4E4J-9NF1": {
-      "tier": "2-Day Pass",
-      "durationHours": 48,
-      "isActivated": true,
-      "activatedAt": "2026-11-27T13:38:58.939Z",
-      "expires": "2026-11-29T13:38:58.939Z",
-      "status": "active",
-      "hwid": "e24895a331fe888b",
-      "activeDevices": [
-        "e24895a331fe888b"
-      ],
-      "deviceLimit": 1,
-      "notes": "",
-      "seller": "ZEROX PANEL OFFICIAL",
-      "createdBy": "Owner",
-      "createdAt": "2026-11-27T13:35:25.094Z"
-    },
     "ZEROX-TRIAL": {
       "tier": "1-Day Pass",
       "durationHours": 24,
