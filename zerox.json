@@ -192,13 +192,14 @@
       "activatedAt": "2026-12-05T16:31:26.863Z",
       "expires": "2026-12-06T16:31:26.863Z",
       "status": "active",
-      "hwid": "4f8c34d3ef55592c, c1a6b78796c3700e, 0628f8f965d73aba, 2629ccadfe38f131, 0694ab080f92394e",
+      "hwid": "4f8c34d3ef55592c, c1a6b78796c3700e, 0628f8f965d73aba, 2629ccadfe38f131, 0694ab080f92394e, 3b09de7975704916",
       "activeDevices": [
         "4f8c34d3ef55592c",
         "c1a6b78796c3700e",
         "0628f8f965d73aba",
         "2629ccadfe38f131",
-        "0694ab080f92394e"
+        "0694ab080f92394e",
+        "3b09de7975704916"
       ],
       "deviceLimit": "unlimited",
       "notes": "",
