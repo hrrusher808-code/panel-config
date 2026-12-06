@@ -38,11 +38,12 @@
       "activatedAt": "2026-12-06T02:46:57.251Z",
       "expires": "2026-12-07T02:46:57.251Z",
       "status": "active",
-      "hwid": "dc37fcfc79d7b04a, 48fdd7bf1497cd53, 9096aef301ae4dc7",
+      "hwid": "dc37fcfc79d7b04a, 48fdd7bf1497cd53, 9096aef301ae4dc7, 65c760d65447f9dd",
       "activeDevices": [
         "dc37fcfc79d7b04a",
         "48fdd7bf1497cd53",
-        "9096aef301ae4dc7"
+        "9096aef301ae4dc7",
+        "65c760d65447f9dd"
       ],
       "deviceLimit": "unlimited",
       "notes": "",
