@@ -38,7 +38,7 @@
       "activatedAt": "2026-12-06T02:46:57.251Z",
       "expires": "2026-12-07T02:46:57.251Z",
       "status": "active",
-      "hwid": "dc37fcfc79d7b04a, 48fdd7bf1497cd53, 9096aef301ae4dc7, 65c760d65447f9dd, d9a7354cd3733024, b8c2584c16b16e19, ddb1d7d57bd5c4ef, ba0484160c518475, 76c8359980820343, 4bde3bde21b8fd58, aa8731855bd5d510, a3168739307cb7fe, cc1542836ac6cfd2, cc3122e9a98e17b2, 4532892526a1c49c, c89d2c6c4076e2c0, 82ba5301c1378c7b, 37a8bb3d56977764, 0cccaf6a85bc6523, 4edd2fa14caa9916, 17bba13f344b8ff6",
+      "hwid": "dc37fcfc79d7b04a, 48fdd7bf1497cd53, 9096aef301ae4dc7, 65c760d65447f9dd, d9a7354cd3733024, b8c2584c16b16e19, ddb1d7d57bd5c4ef, ba0484160c518475, 76c8359980820343, 4bde3bde21b8fd58, aa8731855bd5d510, a3168739307cb7fe, cc1542836ac6cfd2, cc3122e9a98e17b2, 4532892526a1c49c, c89d2c6c4076e2c0, 82ba5301c1378c7b, 37a8bb3d56977764, 0cccaf6a85bc6523, 4edd2fa14caa9916, 17bba13f344b8ff6, ab0b8da3a11b1a12",
       "activeDevices": [
         "dc37fcfc79d7b04a",
         "48fdd7bf1497cd53",
@@ -60,7 +60,8 @@
         "37a8bb3d56977764",
         "0cccaf6a85bc6523",
         "4edd2fa14caa9916",
-        "17bba13f344b8ff6"
+        "17bba13f344b8ff6",
+        "ab0b8da3a11b1a12"
       ],
       "deviceLimit": "unlimited",
       "notes": "",
