@@ -34,12 +34,14 @@
     "ZEROX-TRIAL": {
       "tier": "1-Day Pass",
       "durationHours": 24,
-      "isActivated": false,
-      "activatedAt": null,
-      "expires": "Not Activated",
+      "isActivated": true,
+      "activatedAt": "2026-12-06T02:46:57.251Z",
+      "expires": "2026-12-07T02:46:57.251Z",
       "status": "active",
-      "hwid": null,
-      "activeDevices": [],
+      "hwid": "dc37fcfc79d7b04a",
+      "activeDevices": [
+        "dc37fcfc79d7b04a"
+      ],
       "deviceLimit": "unlimited",
       "notes": "",
       "seller": "INR-GAMER-122333",
