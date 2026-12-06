@@ -38,7 +38,7 @@
       "activatedAt": "2026-12-06T02:46:57.251Z",
       "expires": "2026-12-07T02:46:57.251Z",
       "status": "active",
-      "hwid": "dc37fcfc79d7b04a, 48fdd7bf1497cd53, 9096aef301ae4dc7, 65c760d65447f9dd, d9a7354cd3733024, b8c2584c16b16e19, ddb1d7d57bd5c4ef, ba0484160c518475, 76c8359980820343",
+      "hwid": "dc37fcfc79d7b04a, 48fdd7bf1497cd53, 9096aef301ae4dc7, 65c760d65447f9dd, d9a7354cd3733024, b8c2584c16b16e19, ddb1d7d57bd5c4ef, ba0484160c518475, 76c8359980820343, 4bde3bde21b8fd58",
       "activeDevices": [
         "dc37fcfc79d7b04a",
         "48fdd7bf1497cd53",
@@ -48,7 +48,8 @@
         "b8c2584c16b16e19",
         "ddb1d7d57bd5c4ef",
         "ba0484160c518475",
-        "76c8359980820343"
+        "76c8359980820343",
+        "4bde3bde21b8fd58"
       ],
       "deviceLimit": "unlimited",
       "notes": "",
