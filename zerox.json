@@ -28,6 +28,12 @@
       "expires": "2027-02-01",
       "status": "active",
       "createdAt": "2026-12-03T17:21:28.667Z"
+    },
+    "siva-panelzz": {
+      "credits": 10,
+      "expires": "2027-01-05",
+      "status": "active",
+      "createdAt": "2026-12-06T05:11:37.275Z"
     }
   },
   "keys": {
