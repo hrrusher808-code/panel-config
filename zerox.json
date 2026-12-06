@@ -34,6 +34,12 @@
       "expires": "2027-01-05",
       "status": "active",
       "createdAt": "2026-12-06T05:11:37.275Z"
+    },
+    "BANTI-BHIYA": {
+      "credits": 9999,
+      "expires": "Never",
+      "status": "active",
+      "createdAt": "2026-12-06T09:16:35.067Z"
     }
   },
   "keys": {
